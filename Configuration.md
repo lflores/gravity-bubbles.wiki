@@ -11,4 +11,4 @@ future:
 I hope to do same with spaces, dash, underscore, to apply same logic to more complex texts.
 
 example: 
-[]()
+[labels](https://jsfiddle.net/leoflores/6cLpuL7j/)
