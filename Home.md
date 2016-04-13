@@ -1,1 +1,4 @@
-Welcome to the gravity-bubbles wiki!
+##Gravity Bubbles
+
+
+[[Configuration]]
