@@ -1,6 +1,6 @@
 In the examples folder, find the flare example and open the flare.js file. Locate the following code block where we will create the configuration. 
 
-`chart = new GravityBubbles({
+    chart = new GravityBubbles({
         id: "vis",
         lanes: 5,
         width: sizes.max.width,
@@ -40,7 +40,7 @@ In the examples folder, find the flare example and open the flare.js file. Locat
                 }
             }
         }
-    });`
+    });
 
 
 We will attempt to document a few of the key parts. 
